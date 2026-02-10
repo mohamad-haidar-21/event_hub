@@ -1,0 +1,12 @@
+# IDE
+.idea/
+*.iml
+
+# Frontend
+event_app_frontend/build/
+event_app_frontend/.dart_tool/
+event_app_frontend/.metadata
+
+# Backend (adjust if needed)
+events_hub_backend/target/
+events_hub_backend/.env
